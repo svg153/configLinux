@@ -1,0 +1,2 @@
+# Bootstrap scripts are checked at full warning severity in CI.
+# This file overrides the repository-root .shellcheckrc disables.

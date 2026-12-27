@@ -47,6 +47,6 @@ echo "$issues_json" \
         end
         | [.key, .fields.summary, (.fields.status.name // .fields.status // "-"), (.fields.assignee.displayName // "Unassigned")] | @tsv' \
     | fzf --delimiter $'\t' \
-        --preview "jira issue get {1} --output json 2>/dev/null | jq -r '.fields.description // .renderedFields.description // "(no description)"' | w3m -dump -T text/html" \
+        --preview "jira issue get {1} --output json 2>/dev/null | jq -r '.fields.description // .renderedFields.description // \"(no description)\"' | w3m -dump -T text/html" \
     | awk '{print $1}' \
     | xargs -r -I '%' gh plain-new-branch '%'
