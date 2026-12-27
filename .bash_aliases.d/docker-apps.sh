@@ -119,7 +119,7 @@ alias json2yaml="jq -r yamlify2"
 alias k6="docker run -i loadimpact/k6"
 alias k6r="k6 run - <"
 
-# shellcheck
+# ShellCheck (docker)
 # https://github.com/koalaman/shellcheck
 alias shellcheck="docker run --rm -v \"$PWD:/mnt\" koalaman/shellcheck:stable"
 alias shfmt="docker run --rm -u \"$(id -u):$(id -g)\" -v \"$PWD:/mnt\" -w /mnt mvdan/shfmt:latest"
