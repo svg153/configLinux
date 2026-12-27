@@ -1,0 +1,6 @@
+# Orca workspace configuration for svg153/configLinux.
+# Repositorio de configuracion de shell/entorno: sin dependencias que instalar.
+defaultTabs:
+  - title: Agent
+  - title: Git status
+    command: git status --short
