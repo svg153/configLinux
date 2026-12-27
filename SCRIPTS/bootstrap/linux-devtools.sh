@@ -135,6 +135,7 @@ function install_golang()
     sudo tar -C /usr/local -xzf go${go_version}.linux-amd64.tar.gz
     if ! command -v go &> /dev/null; then
         echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc
+        # shellcheck source=/dev/null
         source ~/.bashrc
     fi
 }

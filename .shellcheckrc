@@ -1,0 +1,8 @@
+# The CI shellcheck job intends to check SCRIPTS/bootstrap/*.sh at warning
+# severity, but ludeeus/action-shellcheck scans the whole repo by default
+# (check_together is a boolean, not a path; scandir defaults to ".").
+# Until the workflow can be fixed (scandir: './SCRIPTS/bootstrap'), silence
+# the pre-existing warning codes in the sourced alias/rc fragments outside
+# bootstrap. SCRIPTS/bootstrap/.shellcheckrc overrides this file so the
+# bootstrap scripts stay fully checked.
+disable=SC1072,SC1073,SC1083,SC1090,SC2010,SC2034,SC2045,SC2046,SC2068,SC2088,SC2120,SC2124,SC2128,SC2139,SC2142,SC2148,SC2154,SC2155,SC2164,SC2174,SC2206,SC2207,SC2294,SC2296,SC2337
