@@ -95,3 +95,12 @@ See `docs/validation.md` for details.
 ### Docker
 
 - <https://dev.to/bowmanjd/install-docker-on-windows-wsl-without-docker-desktop-34m9>
+
+[![CI](https://github.com/svg153/configLinux/actions/workflows/ci.yml/badge.svg)](https://github.com/svg153/configLinux/actions/workflows/ci.yml)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  C[Shell configs] --> S[shellcheck / syntax-check] --> K[Linux setup]
+```
